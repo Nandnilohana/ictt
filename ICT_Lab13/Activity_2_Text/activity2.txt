@@ -1,0 +1,27 @@
+ACTIVITY 2 – TROUBLESHOOTING
+
+Scenario:
+A teammate says contact.html exists on the computer
+but is missing from GitHub.
+
+1. Diagnosis:
+
+The required Git staging and commit steps were skipped.
+The changes were not properly staged and committed
+before pushing to GitHub.
+
+2. Fix using Git commands:
+
+git add contact.html
+git commit -m "Added contact.html"
+git push origin main
+
+3. Explanation:
+
+The file was available on the local computer, but
+its changes were not included in a commit that was
+pushed to GitHub. Git requires files to be staged
+and committed before their changes can be uploaded.
+
+Using git add stages the file, git commit saves the
+changes, and git push uploads them to GitHub.
